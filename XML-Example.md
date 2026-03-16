@@ -74,4 +74,19 @@ The same algorithm definition can be utilized for the specification of other gen
 </alg:Algorithm>
 ```
 
+Here, we can demonstrate one of the significant advantages of using XML. Our definitions can be modular. For example, the same file that contains the code snippet above, also contains the following element:
+
+```xml
+<xi:include href="Algorithm_Test04.xml" xpointer="length_based.AreaOfRect">
+	<xi:fallback></xi:fallback>
+</xi:include>
+```
+
+It refers to the algorithm **AreaOfRect** defined in another file: ```Algorithm_Test04.xml```. This allows us to chain algorithms across file boundaries:
+
+```xml
+<alg:Connection source_algorithm="length_based.AreaOfRect"  source_output="length_based.area" 
+                target_algorithm="length_based.VolumeOfBox" tagret_input="length_based.baseArea" />
+```
+
 ## The Language of ISO 6946: an Instance of The Language of Grid Structures
