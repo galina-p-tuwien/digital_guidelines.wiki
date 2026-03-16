@@ -30,6 +30,8 @@ The chaining of algorithms can be defined by the following type, which allows th
 
 [The complete algorithm definition](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/XML_Schema_Algo2.xsd)
 
+## The Language of ISO 6946
+
 This is how this definition can be applied to the ISO 6946:
 
 ```xml
