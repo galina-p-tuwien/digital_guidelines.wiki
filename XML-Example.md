@@ -187,7 +187,7 @@ The attributes **section_ref** and **layer_ref** in the cell element reference s
 
 ## Defining Compliance Checking Rules
 
-Finally, based on the various formal languages we used to define elements of the ISO 6946, we can formulate compliance checking rules. The example below is the definition of a unit check:
+Finally, based on the various formal languages we used to define elements of the ISO 6946, we can formulate compliance checking rules. The example below is the definition of a generic compliance checking rule:
 
 ```xml
 <xs:complexType name="RuleDeclaration">
@@ -197,7 +197,7 @@ Finally, based on the various formal languages we used to define elements of the
 </xs:complexType>
 ```
 
-And this is its concrete implementation:
+And this is its concrete implementation as a unit check:
 
 ```xml
 <rls:Rules …>
