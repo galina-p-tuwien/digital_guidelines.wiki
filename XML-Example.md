@@ -94,6 +94,17 @@ It refers to the algorithm **AreaOfRect** defined in another file: ```Algorithm_
 Guidelines contain far more than just algorithms. In Section 6.7.2, ISO 6946 defines a grid that aids the calculation of the thermal transmittance of an inhomogeneous construction. Here is a snippet from that definition:
 
 ```xml
+<xs:complexType name="Cell">
+	<xs:sequence>
+		<xs:element name="R_cell" type="gdl:ValueWSIUnit" minOccurs ="1" maxOccurs="1" nillable="false"/>
+		<xs:element name="lambda" type="gdl:ValueWSIUnit" minOccurs ="1" maxOccurs="1" nillable="false"/>
+	</xs:sequence>
+	<xs:attribute name="Guid" type="xs:string" use="required"/>
+	<xs:attribute name="id" type="xs:ID" use="required"/>
+	<xs:attribute name="section_ref" type="xs:NCName" use="required"/>
+	<xs:attribute name="layer_ref" type="xs:NCName" use="required"/>
+</xs:complexType>
+...
 <xs:complexType name="GridAB12">
 	<xs:sequence>
 		<xs:element name="Cell" type="gdl:Cell" minOccurs ="4" maxOccurs="4" nillable="false"/>
