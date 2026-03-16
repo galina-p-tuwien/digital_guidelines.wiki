@@ -174,12 +174,47 @@ A specific application of such a grid can look like this:
 
 The attributes **section_ref** and **layer_ref** in the cell element reference section A and layer 1 respectively, thereby setting the grid’s structure.
 
+## Defining Compliance Checking Rules
+
+Finally, based on the various formal languages we used to define elements of the ISO 6946, we can formulate compliance checking rules. The example below is the definition of a unit check:
+
+```xml
+<xs:complexType name="RuleDeclaration">
+	<xs:attribute name="name" type="xs:string" use="optional"/>
+	<xs:attribute name="xpath" type="xs:string" use="required"/>
+	<xs:attribute name="expected" type="xs:string" use="required"/>
+</xs:complexType>
+```
+
+And this is its concrete implementation:
+
+```xml
+<rls:Rules …>
+    <rls:Rule name="area" 
+            xpath="//*[@semantic_tag='ISO.6946:2017.Section.4.1.A']/@unit" expected="m²"/>
+	<rls:Rule name="thickness" 
+            xpath="//*[@semantic_tag='ISO.6946:2017.Section.4.1.d']/@unit" expected="m"/>
+	<rls:Rule name="surface coefficient of heat transfer"
+            xpath="//*[@semantic_tag='ISO.6946:2017.Section.4.1.h']/@unit" expected="W/(m²K)"/>
+	<rls:Rule name="ventilation rate"
+            xpath="//*[@semantic_tag='ISO.6946:2017.Section.4.1.n']/@unit" expected="1/h"/>
+	<rls:Rule name="thermal resistance"
+            xpath="//*[@semantic_tag='ISO.6946:2017.Section.4.1.R']/@unit" expected="m²K/W"/>
+	<rls:Rule name="thermal transmittance"
+            xpath="//*[@semantic_tag='ISO.6946:2017.Section.4.1.U']/@unit" expected="W/(m²K)"/>
+	<rls:Rule name="volume"
+            xpath="//*[@semantic_tag='ISO.6946:2017.Section.4.1.V']/@unit" expected="m³"/>
+    <rls:Rule name="design thermal conductivity"
+            xpath="//*[@semantic_tag='ISO.6946:2017.Section.4.1.λ']/@unit" expected="W/(mK)" />
+</rls:Rules>
+```
+
 ## Modularity in Action
 
 The example above demonstrates the flexibility of the digitalisation process of a guideline:
 
 - It does not have to be complete;
 - It can make use of multiple already existing definitions and combine them;
-- It can be distributed over multiple files ad multiple platforms.
+- It can be distributed over multiple files and multiple platforms.
 
 [Some files to explore…](https://github.com/galina-p-tuwien/digital_guidelines/tree/main/examples)
