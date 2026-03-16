@@ -133,3 +133,5 @@ It defines a grid type consisting of 4 cells, 2 sections and 2 layers. The inter
 	</xs:unique>
 </xs:element>
 ```
+
+[The Full Grid Definition](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/XMLSchema_ISO6946.xsd)
