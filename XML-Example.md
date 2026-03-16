@@ -183,7 +183,7 @@ A specific application of such a grid can look like this:
 </Grid_2x2>
 ```
 
-The attributes **section_ref** and **layer_ref** in the cell element reference section A and layer 1 respectively, thereby setting the grid’s structure.
+The attributes **section_ref** and **layer_ref** in the cell element reference section A and layer 1 respectively, thereby setting the grid’s structure. Of course, we are not limited to such small grids. We can define model transformation rules for the expansion of a small grid model into one of an arbitrary size.
 
 ## Defining Compliance Checking Rules
 
