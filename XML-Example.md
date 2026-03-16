@@ -6,7 +6,7 @@ This is a language that defines another, more specific, language. Each formal la
 
 ## The Language of Algorithms
 
-The following XML schema excerpt demonstrates an way to define a generic algorith by specifying its constituent types:
+The following XML schema excerpt demonstrates a way to define a generic algorith by specifying its constituent types:
 
 ```xml
 <xs:complexType name="AlgorithmSignature">
