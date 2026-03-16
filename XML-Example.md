@@ -90,3 +90,16 @@ It refers to the algorithm **AreaOfRect** defined in another file: ```Algorithm_
 ```
 
 ## The Language of ISO 6946: an Instance of The Language of Grid Structures
+
+Guidelines contain far more than just algorithms. In Section 6.7.2, ISO 6946 defines a grid that aids the calculation of the thermal transmittance of an inhomogeneous construction. Here is an snippet from that definition:
+
+```xml
+<xs:complexType name="GridAB12">
+	<xs:sequence>
+		<xs:element name="Cell" type="gdl:Cell"  minOccurs ="4" maxOccurs="4" nillable="false"/>
+		<xs:element name="Section" type="gdl:Section"  minOccurs ="2" maxOccurs="2" nillable="false"/>
+		<xs:element name="Layer" type="gdl:Layer"  minOccurs ="2" maxOccurs="2" nillable="false"/>
+		<xs:element name="Template_2Sections_2Layers" type="gdl:Cumulative" minOccurs ="1" maxOccurs="1" nillable="false"/>
+	</xs:sequence>
+</xs:complexType>
+```
