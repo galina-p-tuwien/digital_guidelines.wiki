@@ -135,3 +135,13 @@ It defines a grid type consisting of 4 cells, 2 sections and 2 layers. The inter
 ```
 
 [The Full Grid Definition](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/XMLSchema_ISO6946.xsd)
+
+## Modularity in Action
+
+The example above demonstrates the flexibility of the digitalisation process of a guideline:
+
+- It does not have to be complete;
+- It can make use of multiple already existing definitions and combine them;
+- It can be distributed over multiple files ad multiple platforms.
+
+[Some files to explore…](https://github.com/galina-p-tuwien/digital_guidelines/tree/main/examples)
