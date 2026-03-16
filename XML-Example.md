@@ -44,4 +44,24 @@ This is how this definition can be applied to the ISO 6946:
 </alg:Algorithm>
 ```
 
-[Thermal resistance of homogeneous layers](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/ISO6946_Test01.xml)
+[ISO 6946: Thermal resistance of homogeneous layers](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/ISO6946_Test01.xml)
+
+The same algorithm definition can be utilized for the specification of other generic calculations, e.g., for calculating the volume of a box:
+
+```xml
+<alg:Algorithm name="VolumeOfBox" id="length_based.VolumeOfBox">
+	<alg:Inputs>
+		<alg:Input name="baseArea" id="length_based.baseArea" unit="m²">
+			<alg:Type base_type="Decimal" multiplicity="Single"/>
+		</alg:Input>
+		<alg:Input name="height" id="length_based.height" unit="m">
+			<alg:Type base_type="Decimal" multiplicity="Single"/>
+		</alg:Input>
+	</alg:Inputs>
+	<alg:Outputs>
+		<alg:Output name="volume" id="length_based.volume" unit="m³">
+			<alg:Type base_type="Decimal" multiplicity="Single"/>
+		</alg:Output>
+	</alg:Outputs>
+</alg:Algorithm>
+```
