@@ -26,4 +26,22 @@ The chaining of algorithms can be defined by the following type:
 
 This is how this definition can be applied to the ISO 6946:
 
+```xml
+<alg:Algorithm id="ISO.6946.Section.6.7.1.1.EQ3" name="Thermal resistance of homogeneous layers">
+         <alg:Inputs>
+             <alg:Input id="ISO.6946.Section.4.1.d" name="layer thickness" unit="m">
+                 <alg:Type base_type="Double" multiplicity="Single"/>
+             </alg:Input>
+             <alg:Input id="ISO.6946.Section.4.1.λ" name="design thermal conductivity" unit="W/(mK)">
+                 <alg:Type base_type="Double" multiplicity="Single"/>
+             </alg:Input>
+         </alg:Inputs>
+         <alg:Outputs>
+             <alg:Output id="ISO.6946.Section.4.1.R" name="thermal resistance" unit="m²K/W">
+                 <alg:Type base_type="Double" multiplicity="Single"/>
+             </alg:Output>
+         </alg:Outputs>
+</alg:Algorithm>
+```
+
 [Thermal resistance of homogeneous layers](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/ISO6946_Test01.xml)
