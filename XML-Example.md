@@ -32,7 +32,7 @@ The chaining of algorithms can be defined by the following type, which allows th
 
 ## The Language of ISO 6946
 
-This is how this definition can be applied to the ISO 6946:
+The language of algorithms we just defined can be used to define those parts of the ISO 6946 that behave like algorithms, e.g., equations:
 
 ```xml
 <alg:Algorithm id="ISO.6946.Section.6.7.1.1.EQ3" name="Thermal resistance of homogeneous layers">
