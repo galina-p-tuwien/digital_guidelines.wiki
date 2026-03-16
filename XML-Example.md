@@ -30,7 +30,7 @@ The chaining of algorithms can be defined by the following type, which allows th
 
 [The complete algorithm definition](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/XML_Schema_Algo2.xsd)
 
-## The Language of ISO 6946
+## The Language of ISO 6946: an Instance of The Language of Algorithms
 
 The language of algorithms we just defined can be used to define those parts of the ISO 6946 that behave like algorithms, e.g., equations:
 
@@ -73,3 +73,5 @@ The same algorithm definition can be utilized for the specification of other gen
 	</alg:Outputs>
 </alg:Algorithm>
 ```
+
+## The Language of ISO 6946: an Instance of The Language of Grid Structures
