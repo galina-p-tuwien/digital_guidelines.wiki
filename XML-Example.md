@@ -11,8 +11,18 @@ The following XML schema file demonstrates an approach to defining a generic alg
 	...
 </xs:complexType>
 ```
+The chaining of algorithms can be defined by the following type:
+```xml
+<xs:complexType name="AlgorithmConnection">
+	<xs:attribute name="source_algorithm" type="xs:IDREF" use="required"/>
+	<xs:attribute name="source_output" type="xs:IDREF" use="required"/>
+	<xs:attribute name="target_algorithm" type="xs:IDREF" use="required"/>
+	<xs:attribute name="tagret_input" type="xs:IDREF" use ="required"/>
+	<xs:attribute name="conversion_factor" type="xs:decimal" default="1"/>
+</xs:complexType>
+```
 
-[The complete algorithm](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/XML_Schema_Algo2.xsd)
+[The complete algorithm definition](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/XML_Schema_Algo2.xsd)
 
 This is how this definition can be applied to the ISO 6946:
 
