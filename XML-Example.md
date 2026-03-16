@@ -11,7 +11,7 @@ The following XML schema file demonstrates an approach to defining a generic alg
 	...
 </xs:complexType>
 ```
-The chaining of algorithms can be defined by the following type:
+The chaining of algorithms can be defined by the following type, which allows the inputs and outputs of various algorithms to be connected as needed:
 ```xml
 <xs:complexType name="AlgorithmConnection">
 	<xs:attribute name="source_algorithm" type="xs:IDREF" use="required"/>
