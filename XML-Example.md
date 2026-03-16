@@ -1,5 +1,9 @@
 # Partial Implementation of Section 6 of ISO 6946
 
+## The Meta Language
+
+This is a language that defines another, more specific, language. Each formal language can become the meta language for another. In this example, we use XML as a meta language to define the language of algorithms. Of course, this is not the only possible approach to defining the language of algorithms; it is the approach best suited to our specific purpose.
+
 The following XML schema file demonstrates an approach to defining a generic algorith by specifying its constituent types:
 
 ```xml
