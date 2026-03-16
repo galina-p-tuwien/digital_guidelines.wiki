@@ -103,3 +103,33 @@ Guidelines contain far more than just algorithms. In Section 6.7.2, ISO 6946 def
 	</xs:sequence>
 </xs:complexType>
 ```
+
+It defines a grid type consisting of 4 cells, 2 sections and 2 layers. The interdependencies among the cells, sections and layers are expressed as constraints in the realisation of the type: 
+
+```xml
+<xs:element name="Grid_2x2" type="gdl:GridAB12" nillable="true">
+	<xs:key name="sectionKey">
+		<xs:selector xpath="./gdl:Section"/>
+		<xs:field xpath="@num"/>
+	</xs:key>
+	<xs:keyref name="sectionKeyRef" refer="gdl:sectionKey">
+		<xs:selector xpath="./gdl:Cell"/>
+		<xs:field xpath="@section_ref"/>
+	</xs:keyref>
+
+	<xs:key name="layerKey">
+		<xs:selector xpath="./gdl:Layer"/>
+		<xs:field xpath="@num"/>
+	</xs:key>
+	<xs:keyref name="layerKeyRef" refer="gdl:layerKey">
+		<xs:selector xpath="./gdl:Cell"/>
+		<xs:field xpath="@layer_ref"/>
+	</xs:keyref>
+
+	<xs:unique name="Section_Layer">
+		<xs:selector xpath="./gdl:Cell"/>
+		<xs:field xpath="@section_ref"/>
+		<xs:field xpath="@layer_ref"/>
+	</xs:unique>
+</xs:element>
+```
