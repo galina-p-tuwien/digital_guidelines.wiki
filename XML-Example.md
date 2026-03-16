@@ -136,6 +136,44 @@ It defines a grid type consisting of 4 cells, 2 sections and 2 layers. The inter
 
 [The Full Grid Definition](https://github.com/galina-p-tuwien/digital_guidelines/blob/main/examples/XMLSchema_ISO6946.xsd)
 
+A specific application of such a grid can look like this:
+
+```xml
+<Grid_2x2>
+	<Cell Guid="cell_1A" id="cell_1A" section_ref="sA" layer_ref="L01">
+		<R_cell unit="m_sq_K_per_W">
+			<value>1.25</value>
+		</R_cell>
+		<lambda unit="W_per_m_and_K">
+			<value>0.12</value>
+		</lambda>
+	</Cell>
+	<!-- 3 more cells -->
+	
+	<Section Guid="sect_A" id="sect_A" num="sA">
+		<R_sect unit="m_sq_K_per_W">
+			<value>2.25</value>
+		</R_sect>
+		<f_sect unit="NONE">
+			<value>0.4</value>
+		</f_sect>
+	</Section>
+	<!-- section B-->
+
+	<Layer Guid="lay_01" id="lay_01" num="L01">
+		<R_layer unit="m_sq_K_per_W">
+			<value>2.1</value>
+		</R_layer>
+		<d_layer unit="m">
+			<value>0.15</value>
+		</d_layer>
+	</Layer>
+	<!-- layer 2-->
+</Grid_2x2>
+```
+
+The attributes **section_ref** and **layer_ref** in the cell element reference section A and layer 1 respectively, thereby setting the grid’s structure.
+
 ## Modularity in Action
 
 The example above demonstrates the flexibility of the digitalisation process of a guideline:
