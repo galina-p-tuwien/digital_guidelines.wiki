@@ -91,7 +91,7 @@ It refers to the algorithm **AreaOfRect** defined in another file: ```Algorithm_
 
 ## The Language of ISO 6946: an Instance of The Language of Grid Structures
 
-Guidelines contain far more than just algorithms. In Section 6.7.2, ISO 6946 defines a grid that aids the calculation of the thermal transmittance of an inhomogeneous construction. Here is an snippet from that definition:
+Guidelines contain far more than just algorithms. In Section 6.7.2, ISO 6946 defines a grid that aids the calculation of the thermal transmittance of an inhomogeneous construction. Here is a snippet from that definition:
 
 ```xml
 <xs:complexType name="GridAB12">
